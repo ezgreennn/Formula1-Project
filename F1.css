@@ -1,0 +1,121 @@
+* {
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+
+.formulas{
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+    max-width: 100%;
+    background-color: #ffffff;
+    padding: 15px;
+}
+
+.formula {
+    display: flex;
+    gap: 25px;
+    font-size: 20px;
+    
+}
+
+.store {
+    display: flex;
+    gap: 25px;
+    font-size: 15px;
+    font-family:'Titillium Web', sans-serif;
+}
+
+.formula a{
+    text-decoration: none;
+    font-weight: bold;
+    color: rgb(153, 151, 151);
+}
+
+.formula a:hover{
+    color: black;
+    transform: scale(1.3);
+    transition: all 0.3s ease;
+}
+
+/* STORE LINKS */
+.store a{
+    position: relative;
+    text-decoration: none;
+    font-weight: bold;
+    color: black;
+}
+
+/* underline element */
+.store a::after{
+    content: "";
+    position: absolute;
+    left: 50%;
+    bottom: -3px;
+    width: 100%;
+    height: 2px;
+    background: red;
+
+    transform: translateX(-50%) scaleX(0);
+    transform-origin: center;
+    transition: transform 0.3s ease;
+}
+
+/* hover effect */
+.store a:hover{
+    color: red;
+}
+
+.store a:hover::after{
+    transform: translateX(-50%) scaleX(1);
+}
+
+/* NAVBAR DESIGH */
+
+.navbar{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    padding:20px 40px;
+    background:#0c0c14;
+}
+
+.nav-menu{
+    display:flex;
+    gap:30px;
+}
+
+.nav-logo img{
+    width: 10rem;
+}
+
+.nav-menu a{
+    position: relative;
+    text-decoration:none;
+    color:white;
+    font-family:'Titillium Web', sans-serif;
+    font-weight:600;
+    font-size:18px;
+}
+
+/* underline element */
+.nav-menu a::after{
+    content:"";
+    position:absolute;
+    left:50%;
+    bottom:-6px;
+    width:100%;
+    height:2px;
+    background:red;
+
+    transform:translateX(-50%) scaleX(0);
+    transform-origin:center;
+    transition:transform 0.3s ease;
+}
+
+/* hover effect */
+.nav-menu a:hover::after{
+    transform:translateX(-50%) scaleX(1);
+}
+
